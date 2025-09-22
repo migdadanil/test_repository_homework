@@ -3,7 +3,7 @@ import re
 
 a = 5
 b = 4.89
-print(a+b , a-b , a/b)
+print(a+b , a-b , a*b , a/b)
 
 r = 5
 s = r**2 * 3.14159
